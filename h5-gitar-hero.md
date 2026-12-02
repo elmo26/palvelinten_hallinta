@@ -19,6 +19,14 @@ Kaikki tehtävät (paitsi g) tehty Debian 13 "trixie" virtuaalikoneella. Hypervi
 
 ## a) Online
 
+Tässä tehtävässä oli määrä tehdä uusi varasto githubiin tai vastaavaan palveluun niin, että nimessä ja kuvauksessa on sana "sunshine".
+
+https://github.com/elmo26/sunshine-and-rainbows
+
+<img width="1030" height="749" alt="kuva" src="https://github.com/user-attachments/assets/f710d689-9827-41f9-b5c7-6854589538d6" />
+
+Kuva 1. Tein varaston githubiin.
+
 ## b) Dolly
 
 ## c) Doh!
