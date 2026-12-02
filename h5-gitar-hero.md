@@ -7,10 +7,15 @@ Kaikki tehtävät (paitsi g) tehty Debian 13 "trixie" virtuaalikoneella. Hypervi
 ### Chacon and Straub 2014: Pro Git, 2ed: [1.3 Getting Started - What is Git?](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
 
 * Git on versionhallintajärjestelmä (VCS), mikä eroaa muista versionhallintajärjestelmistä merkittävästi sen tavassa käsitellä ja tallentaa tietoa.
-* Git käsittelee dataa kuin levykuvia pienestä tiedostojärjestlemästä, josta se ottaa kopion aina kun tallennus (commit) tehdään. Mikäli jotakin tiedostoa ei muokata, git vain linkkaa uuteen versioon muokkaamattoman version edellisestä versiosta.
+* Git käsittelee dataa kuin levykuvia pienestä tiedostojärjestlemästä, josta se ottaa kopion aina kun tallennus `(commit)` tehdään.
 * Lähes kaikki operaatiot ovat paikallisia. Gitillä voi esimerkiksi versiohistoriaa paikallisesti (gitin luoma paikallinen tietokanta). Verkkoyhteyden tarvitsee vain, jos haluaa puskea uuden version esim. github repoon.
+* Git koostuu kolmesta osasta, jossa työ voi olla. `Working directory`: versio projektista, johon voit tehdä muutoksia ja käyttää. `Staging Area`: tiedosto, mikä pitää sisällään tiedon siitä, mitä seuraavaan `commitiin` menee. `.git directory (Repository)`: projektin tietokanta, sisältää mm viimeisimmän version (viimeisin commit).
 
-### Git komennot - git add --all && git commit; git pull && git push
+### Git komennot: git add --all && git commit; git pull && git push
+
+* `git add --all` lisää kaikki tehdyt muutokset odottamaan seuraavaa commitia.
+* `git commit` puskee uuden version tietokantaan. Vähän kuten save-nappi tekstieditorissa.
+* `git pull` vetää uusimman version projektista, keskitetystä paikasta kuten githubista. `git push` työntää viimeisimmän oman version määriteltyyn paikkaan (esim github).
 
 ## a) Online
 
@@ -27,3 +32,11 @@ Kaikki tehtävät (paitsi g) tehty Debian 13 "trixie" virtuaalikoneella. Hypervi
 ## h)
 
 ## Lähteet 
+
+Karvinen, T 2026a. Palvelinten Hallinta. Luento, Haaga-Helia ammattikorkeakoulu. Kuunneltu 26.11.2026.
+
+Karvinen, T 2026b. Palvelinten Hallinta. Luettu 2.12.2026. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/
+
+Chacon and Straub 2014. Pro Git, 2ed: 1.3 Getting Started - What is Git? Luettu 2.12.2026. Luettavissa: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+
+GeeksForGeeks 2026. Basic Git Commands with Examples. Luettu 2.12.2026. Luettavissa: https://www.geeksforgeeks.org/git/basic-git-commands-with-examples/
