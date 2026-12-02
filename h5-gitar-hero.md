@@ -57,6 +57,16 @@ Kuva 4. git reset --hard toteutus.
 
 ### Tehtävänanto: Tarkastele ja selitä varastosi lokia. Näytä myös, mitä muutoksia tiedostoihin on tehty. Tarkista, että nimesi ja sähköpostiosoitteesi näkyy haluamallasi tavalla ja korjaa tarvittaessa.
 
+Rupesin katsomaan varastoni lokia komennolla `git log --patch`. Ruutukaappauksessa näkyy mitä tulostui. Lokista näkee kohdan "initial commit" sekä ylempänä kommentti "made changes to readme". Molemmista commiteista näkee myös hash-arvot, joiden avulla näkee mitä milloinkin on tehty.
+
+
+<img width="2880" height="1720" alt="image" src="https://github.com/user-attachments/assets/594fc1b4-9481-488f-abe1-0c1b1d7e2cad" />
+
+Kuva 5. Loki.
+
+Kuvan yläosassa näkyy myös, että nimi ja sähköposti on muodossa `Author: My name <foo@foo.xyz>`. Korjasin nämä oikeiksi komennoilla 
+`git config --global user.name "Elmo Siimes"` ja `git config --global user.email "elmo.siimes@email.com"`.
+
 ## e) Gitanible
 
 ## f) Pari Projektiin
