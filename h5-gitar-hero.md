@@ -45,9 +45,23 @@ Kuva 3. Muutos näkyy weppiliittymässä.
 
 ## c) Doh!
 
+### Tehtävänanto: Tee tyhmä muutos gittiin, älä tee commit:tia. Tuhoa huonot muutokset ‘git reset --hard’. Huomaa, että tässä toiminnossa ei ole peruutusnappia.
+
+Tein uuden ohjelman `foo.py` ja lisäsin sen "jonoon" `git add .`, mutta en tehnyt commitia. Ajoin komennon `git reset --hard`, ja kuten näkyy, git palautti minut edellisen commitin tasolle.
+
+<img width="2880" height="1720" alt="image" src="https://github.com/user-attachments/assets/9a48e41e-0b05-4cea-9704-493f208d235c" />
+
+Kuva 4. git reset --hard toteutus.
+
+## d) Tukki
+
+### Tehtävänanto: Tarkastele ja selitä varastosi lokia. Näytä myös, mitä muutoksia tiedostoihin on tehty. Tarkista, että nimesi ja sähköpostiosoitteesi näkyy haluamallasi tavalla ja korjaa tarvittaessa.
+
 ## e) Gitanible
 
 ## f) Pari Projektiin
+
+Pari hankittu, projekti tehty.
 
 ## g) Se toinen järjestelmä 
 
