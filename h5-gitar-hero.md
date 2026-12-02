@@ -19,7 +19,7 @@ Kaikki tehtävät (paitsi g) tehty Debian 13 "trixie" virtuaalikoneella. Hypervi
 
 ## a) Online
 
-Tässä tehtävässä oli määrä tehdä uusi varasto githubiin tai vastaavaan palveluun niin, että nimessä ja kuvauksessa on sana "sunshine".
+### Tässä tehtävässä oli määrä tehdä uusi varasto githubiin tai vastaavaan palveluun niin, että nimessä ja kuvauksessa on sana "sunshine".
 
 https://github.com/elmo26/sunshine-and-rainbows
 
@@ -28,6 +28,20 @@ https://github.com/elmo26/sunshine-and-rainbows
 Kuva 1. Tein varaston githubiin.
 
 ## b) Dolly
+
+### Tehtävänanto: Kloonaa edellisessä kohdassa tehty uusi varasto itsellesi, tee muutoksia omalla koneella, puske ne palvelimelle, ja näytä, että ne ilmestyvät weppiliittymään.
+
+Aloitin kloonaamalla varaston itselleni komennolla `git clone git@github.com:elmo26/sunshine-and-rainbows.git`. Huom ssh-linkki käytössä ja olin jo aikaisemmin lisännyt julkisen ssh-avaimeni githubiin, joten sitä ei tässä tarvinnut enää tehdä.
+
+Tämän jälkeen muutin readme.md-tiedostoa lisäämällä sinne tekstinpätkän "This readme was edited and pushed over ssh with git". Sitten lisäsin puskettavat asiat `git add .`, työnsin version ulos `git commit` ja viimeiseksi puskin sen githubiin `git push`.
+
+<img width="2880" height="1720" alt="image" src="https://github.com/user-attachments/assets/b77c7ae4-daad-4692-878a-91c474483a91" />
+
+Kuva 2. Kuvassa näkyy kaikki käytetyt komennot.
+
+<img width="2880" height="1720" alt="image" src="https://github.com/user-attachments/assets/2e6e79fb-6407-466c-a14e-08bc4453f736" />
+
+Kuva 3. Muutos näkyy weppiliittymässä.
 
 ## c) Doh!
 
