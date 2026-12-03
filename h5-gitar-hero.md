@@ -102,6 +102,20 @@ Pari hankittu, projekti tehty.
 
 ## g) Se toinen järjestelmä 
 
+### kokeile Gittiä eri käyttöjärjestelmällä kuin sillä, millä teit muut harjoitukset
+
+Päätin kokeilla gittiä windowsilla. Asensin gitin windowsin graafisen installerin avulla: https://git-scm.com/install/windows. Käytin oletusasetuksia graafisessa asennuksessa. Gitin mukana tuli sen oma terminaaliympäristö "UCRT64". Avasin ympäristön ja loin uuden kansion `mkdir code` ja menin kyseiseen kansioon `cd code`.
+
+Loin uuden ssh-avainparin ssh-keygen.exe ja laitoin julkisen avaimen githubiin (settings -> SSH and GPG keys -> new SSH key). Sitten kloonasin tässä tehtävässä aiemmin tehdyn "sunshine-and-rainbows" repositoryn koneelle `git clone git@github.com:elmo26/sunshine-and-rainbows.git`. Muokkasin readme.md-tiedostoa `nano.exe README.md` lauseella "This file was edited in Windows with git". Sitten `git add .` lisäsin muutokset commitia varten, sitten `git commit` ja viimeisenä puskin muutokset githubiin `git push`.
+
+<img width="632" height="289" alt="kuva" src="https://github.com/user-attachments/assets/d83c2f8b-73e3-492a-8098-45a34384d211" />
+
+Kuva 9. git push on windows
+
+<img width="822" height="567" alt="kuva" src="https://github.com/user-attachments/assets/1a45b896-d615-44d5-a263-66dfa94e9902" />
+
+Kuva 10. muutokset weppiliittymässä.
+
 ## h)
 
 ## Lähteet 
