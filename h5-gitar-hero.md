@@ -57,17 +57,44 @@ Kuva 4. git reset --hard toteutus.
 
 ### Tehtävänanto: Tarkastele ja selitä varastosi lokia. Näytä myös, mitä muutoksia tiedostoihin on tehty. Tarkista, että nimesi ja sähköpostiosoitteesi näkyy haluamallasi tavalla ja korjaa tarvittaessa.
 
-Rupesin katsomaan varastoni lokia komennolla `git log --patch`. Ruutukaappauksessa näkyy mitä tulostui. Lokista näkee kohdan "initial commit" sekä ylempänä kommentti "made changes to readme". Molemmista commiteista näkee myös hash-arvot, joiden avulla näkee mitä milloinkin on tehty.
+Rupesin katsomaan varastoni lokia komennolla `git log --patch`. Ruutukaappauksessa näkyy mitä tulostui. Lokista näkee kohdan "initial commit" eli ensimmäinen commit. Ylempänä kommentti "made changes to readme". Molemmista commiteista näkee myös hash-arvot, joiden avulla näkee mitä milloinkin on tehty.
+
+Myöskin commit-viestit sekä muutosten määrä näkyy commiteissa.
 
 
 <img width="2880" height="1720" alt="image" src="https://github.com/user-attachments/assets/594fc1b4-9481-488f-abe1-0c1b1d7e2cad" />
 
 Kuva 5. Loki.
 
+
 Kuvan yläosassa näkyy myös, että nimi ja sähköposti on muodossa `Author: My name <foo@foo.xyz>`. Korjasin nämä oikeiksi komennoilla 
 `git config --global user.name "Elmo Siimes"` ja `git config --global user.email "elmo.siimes@email.com"`.
 
 ## e) Gitanible
+
+### Laita ansible versionhallintaan. Tee jokin muutos, aja ansibllla, tallenna versio (commit).
+
+Menin ansible-kansioon ja alustin git-repositoryn komennolla `git init`, mikä käytännössä luo tyhjän git varaston.
+Muutin ansiblessa mitä rooleja on käytössä. Ansible-kansioon on harjoituksien varrella tullut aika paljon rooleja, mutta jätin vain roolit "git" ja "rauski" voimaaan site.yml tiedostoon.
+
+Git-roolin on määrä kloonata kaikki tiedostot meikäläisen "Verkkoon tunkeutuminen ja tiedustelu" -github repositorysta polkuun /home/tauski/git. rauski-rooli puolestaan on tehty siksi, että ansible pystyy ajamaan komentoja sudona rauski-käyttäjällä ilman että salasanaa tarvitsee käyttää.
+
+Ajoin ansiblen komennolla `ansible-playbook site.yml`.
+
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/fe5a9981-b0ce-4505-a76f-171c9de380ef" />
+Kuva 6. ansible-playbook.
+
+Muutoksia tuli, en ollut ajanut git-roolia hetkeen.
+
+<img width="1840" height="412" alt="image" src="https://github.com/user-attachments/assets/6925e653-bafb-440f-a47c-e86d5a308d05" />
+
+Kuva 7. mitä rooli git sai aikaan.
+
+Ansible-osuus tehty, joten aika lisätä kansio versionhallintaan: `git add .` ja `git commit`.
+
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/db672849-2a27-4cfa-8e8e-7d18f75da94e" />
+
+Kuva 8. Ansible-kansio lisätty gitin versionhallintaan.
 
 ## f) Pari Projektiin
 
