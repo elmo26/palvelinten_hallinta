@@ -8,7 +8,7 @@ Kaikki tehtävät (paitsi g) tehty Debian 13 "trixie" virtuaalikoneella. Hypervi
 
 * Git on versionhallintajärjestelmä (VCS), mikä eroaa muista versionhallintajärjestelmistä merkittävästi sen tavassa käsitellä ja tallentaa tietoa.
 * Git käsittelee dataa kuin levykuvia pienestä tiedostojärjestlemästä, josta se ottaa kopion aina kun tallennus `(commit)` tehdään.
-* Lähes kaikki operaatiot ovat paikallisia. Gitillä voi esimerkiksi versiohistoriaa paikallisesti (gitin luoma paikallinen tietokanta). Verkkoyhteyden tarvitsee vain, jos haluaa puskea uuden version esim. github repoon.
+* Lähes kaikki operaatiot ovat paikallisia. Gitillä voi esimerkiksi katsoa versiohistoriaa paikallisesti (gitin luoma paikallinen tietokanta). Verkkoyhteyden tarvitsee vain, jos haluaa puskea uuden version esim. github repoon.
 * Git koostuu kolmesta osasta, jossa työ voi olla. `Working directory`: versio projektista, johon voit tehdä muutoksia ja käyttää. `Staging Area`: tiedosto, mikä pitää sisällään tiedon siitä, mitä seuraavaan `commitiin` menee. `.git directory (Repository)`: projektin tietokanta, sisältää mm viimeisimmän version (viimeisin commit).
 
 ### Git komennot: git add --all && git commit; git pull && git push
