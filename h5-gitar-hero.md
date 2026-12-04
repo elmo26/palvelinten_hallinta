@@ -118,7 +118,11 @@ Kuva 9. git push on windows
 
 Kuva 10. muutokset weppiliittymässä.
 
-## h)
+## h) Vapaaehtoinen
+
+### Tehtävä: anna kaverillesi (tai alter egollesi) oikeus kirjoittaa varastoosi (commit access). Tehkää molemmat muutoksia varastoon gitillä.
+
+Annoin kaverille access oikeudet tässä tehtävässä aiemmin tekemääni github-repoon "sunshine-and-rainbows" ( repo -> settings -> collaborators - > Add people). Kaveri teki muutoksia repon readme-tiedostoon. Sitten vedin muutokset `git pull`, tein itse muutoksia ja ajoin `git add .`, `git commit` ja `git push` omatkin muutokset githubiin.
 
 ## Lähteet 
 
