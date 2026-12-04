@@ -128,6 +128,12 @@ Annoin kaverille access oikeudet tässä tehtävässä aiemmin tekemääni githu
 
 Kuva 10. git pull, muutokset ja git push
 
+Lopputulos näkyy vielä weppiliittymässä.
+
+<img width="1310" height="722" alt="kuva" src="https://github.com/user-attachments/assets/fedda84e-8874-4bdf-992b-902f103be208" />
+
+Kuva 11. Weppiliittymässä näkyy, ketkä on tehneet repoon muutoksia.
+
 ## Lähteet 
 
 Karvinen, T 2026a. Palvelinten Hallinta. Luento, Haaga-Helia ammattikorkeakoulu. Kuunneltu 26.11.2026.
