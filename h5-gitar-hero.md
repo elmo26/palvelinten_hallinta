@@ -124,6 +124,10 @@ Kuva 10. muutokset weppiliittymässä.
 
 Annoin kaverille access oikeudet tässä tehtävässä aiemmin tekemääni github-repoon "sunshine-and-rainbows" ( repo -> settings -> collaborators - > Add people). Kaveri teki muutoksia repon readme-tiedostoon. Sitten vedin muutokset `git pull`, tein itse muutoksia ja ajoin `git add .`, `git commit` ja `git push` omatkin muutokset githubiin.
 
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/797bbfdb-22c9-4f64-bb03-283a928f13ef" />
+
+Kuva 10. git pull, muutokset ja git push
+
 ## Lähteet 
 
 Karvinen, T 2026a. Palvelinten Hallinta. Luento, Haaga-Helia ammattikorkeakoulu. Kuunneltu 26.11.2026.
