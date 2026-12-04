@@ -15,7 +15,8 @@ Kaikki tehtävät (paitsi g) tehty Debian 13 "trixie" virtuaalikoneella. Hypervi
 
 * `git add --all` lisää kaikki tehdyt muutokset odottamaan seuraavaa commitia.
 * `git commit` puskee uuden version tietokantaan. Vähän kuten save-nappi tekstieditorissa.
-* `git pull` vetää uusimman version projektista, keskitetystä paikasta kuten githubista. `git push` työntää viimeisimmän oman version määriteltyyn paikkaan (esim github).
+* `git pull` vetää uusimman version projektista, keskitetystä paikasta kuten githubista. `git push` työntää viimeisimmän oman version määriteltyyn paikkaan (esim github)
+(GeeksForGeeks 2026).
 
 ## a) Online
 
